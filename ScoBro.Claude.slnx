@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ScoBro.Claude/ScoBro.Claude.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ScoBro.Claude.Tests/ScoBro.Claude.Tests.csproj" />
+    <Project Path="tests/ScoBro.Claude.IntegrationTests/ScoBro.Claude.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
